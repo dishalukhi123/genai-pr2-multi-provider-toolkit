@@ -1,0 +1,14 @@
+# Secrets - NEVER commit
+.env
+*.env
+!.env.example
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Generated at runtime (keep calls_log.csv - it is a deliverable)
+checkpoints/

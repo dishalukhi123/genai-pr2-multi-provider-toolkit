@@ -1,0 +1,89 @@
+{
+  "invoice_1.png": {
+    "vendor": "Blue Lotus Stationery",
+    "number": "BL-1001",
+    "date": "2026-03-04",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "A4 paper ream",
+        "quantity": 5,
+        "unit_price": 320.0,
+        "amount": 1600.0
+      },
+      {
+        "description": "Gel pens (box)",
+        "quantity": 3,
+        "unit_price": 150.0,
+        "amount": 450.0
+      },
+      {
+        "description": "Stapler",
+        "quantity": 1,
+        "unit_price": 245.5,
+        "amount": 245.5
+      }
+    ],
+    "subtotal": 2295.5,
+    "tax": 413.19,
+    "total": 2708.69
+  },
+  "invoice_2.png": {
+    "vendor": "Sunrise Cafe",
+    "number": "SC-2077",
+    "date": "2026-05-19",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Cappuccino",
+        "quantity": 4,
+        "unit_price": 3.5,
+        "amount": 14.0
+      },
+      {
+        "description": "Veg sandwich",
+        "quantity": 2,
+        "unit_price": 6.25,
+        "amount": 12.5
+      },
+      {
+        "description": "Brownie",
+        "quantity": 3,
+        "unit_price": 2.8,
+        "amount": 8.4
+      }
+    ],
+    "subtotal": 34.9,
+    "tax": 2.79,
+    "total": 37.69
+  },
+  "invoice_3.png": {
+    "vendor": "Orbit Computers",
+    "number": "OC-5590",
+    "date": "2026-08-30",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "USB-C cable",
+        "quantity": 2,
+        "unit_price": 9.99,
+        "amount": 19.98
+      },
+      {
+        "description": "Wireless mouse",
+        "quantity": 1,
+        "unit_price": 24.5,
+        "amount": 24.5
+      },
+      {
+        "description": "Laptop stand",
+        "quantity": 1,
+        "unit_price": 39.0,
+        "amount": 39.0
+      }
+    ],
+    "subtotal": 83.48,
+    "tax": 4.17,
+    "total": 87.65
+  }
+}

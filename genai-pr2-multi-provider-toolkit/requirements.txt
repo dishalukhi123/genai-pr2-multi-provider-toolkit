@@ -1,0 +1,12 @@
+streamlit>=1.38
+pydantic>=2.5
+openai>=1.40
+google-genai>=1.0
+python-dotenv>=1.0
+tiktoken>=0.7
+requests>=2.31
+pandas>=2.0
+matplotlib>=3.7
+pillow>=10.0
+jupyter>=1.0
+nbformat>=5.9

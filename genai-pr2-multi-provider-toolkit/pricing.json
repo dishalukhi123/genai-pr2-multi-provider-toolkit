@@ -1,0 +1,7 @@
+{
+  "_note": "Task 3: fill from each provider's OFFICIAL pricing page (USD per 1M tokens). Leave null if free-only/unknown. Write the date you checked.",
+  "_date_checked": null,
+  "gemini": {"input_per_1m": null, "output_per_1m": null, "source_url": ""},
+  "groq":   {"input_per_1m": null, "output_per_1m": null, "source_url": ""},
+  "openai": {"input_per_1m": null, "output_per_1m": null, "source_url": ""}
+}
